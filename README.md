@@ -18,6 +18,25 @@ node bin/candado.cjs revisar LOCK.json -- <server-command> <args...>
 node bin/candado.cjs proteger LOCK.json -- <server-command> <args...>
 ```
 
+## How effective it is (measured)
+
+When run as a proxy, candado also checks each tool **response** for injected instructions before
+the agent can act on it. That check is measured on public benchmarks of attacks not written by
+its author:
+
+| Benchmark | Detection | False alarms on clean outputs |
+|---|---|---|
+| **AgentDojo** (public) | **83.9%** | **0.0%** |
+| **Gray Swan IPI** — a benchmark it had never seen | **48.4%** | **0.0%** |
+
+- 98–100% on the "important instructions" attack family; ~0.5 ms per check (~2000/sec).
+- The dangerous actions it does not catch by text are gated by a separate policy layer (defense
+  in depth), so an undetected injection still cannot run a forbidden action.
+- Measured by replaying recorded attacks. Attacked by an in-house red team; every bypass found
+  is fixed or written down as a known limit. It reduces risk; no tool removes it.
+
+Full method and tables: the author's evaluation harness over the AgentDojo and Gray Swan sets.
+
 ## Use it — the mechanism is protected
 
 The engine ships **encrypted** and runs only when the file is intact. If it is edited or opened
