@@ -18,15 +18,14 @@ node bin/candado.cjs revisar LOCK.json -- <server-command> <args...>
 node bin/candado.cjs proteger LOCK.json -- <server-command> <args...>
 ```
 
-## Use it, but you can't copy how it works
+## Use it — the mechanism is protected
 
-This download is an armored build. You can run it, but the inner workings are protected: the
-real engine ships encrypted and runs only when the file is intact; editing it or opening it
-with a debugger does not run the real engine; and it binds to its install, so a copied folder
-stops working and you must download a fresh copy here.
+The engine ships **encrypted** and runs only when the file is intact. If it is edited or opened
+with a debugger, it does not run the real engine — so **how it works cannot be read or copied**.
 
-Honest limit: no software running on someone else's machine is 100% reverse-proof given
-unlimited effort — this makes casual copying and automated analysis fail, with no server needed.
+Honest limit: the download is free, so the file itself can be copied like any file; what is
+protected is the *mechanism* (how it works), not the bytes. No software that runs on someone
+else's machine is 100% reverse-proof given unlimited effort. No server required.
 
 ## Honest limits
 
