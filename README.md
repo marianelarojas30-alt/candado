@@ -37,6 +37,12 @@ its author:
 
 Full method and tables: the author's evaluation harness over the AgentDojo and Gray Swan sets.
 
+**Defense in depth.** Detection is only one layer. On a second benchmark candado had never seen
+(BIPIA), its text check caught 0% of the *code* attacks — but when paired with the action layer
+(guardia), **100% were stopped from running autonomously**: 7 denied outright as offensive, 43
+gated behind human approval. An agent cannot run unapproved code unattended, and with no human
+present guardia denies. So an injected action is stopped even when text detection misses it.
+
 ## Use it — the mechanism is protected
 
 The engine ships **encrypted** and runs only when the file is intact. If it is edited or opened
