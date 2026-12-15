@@ -1,3 +1,5 @@
+> © 2026 Marianela Bourgault. Proprietary methodology and red-team harness. Shared for review; authorship and ownership retained.
+
 # Evaluation harness
 
 These are the exact scripts that produced the numbers on the write-up. They are here so the method can be
@@ -36,9 +38,9 @@ The scripts import two siblings: `candado` (this repo) and `guardia` (the action
 
 - The **candado** parts — the dangerous-code signal and the AgentDojo/BIPIA output checks — run against this
   public repo.
-- The **guardia** parts — IDOR, exfil, SSRF, and the code-execution gating — need guardia. guardia is
-  **patent-pending**; its source is available for review on request. Until then these scripts are here to be
-  **read** (the exact attacks and judging are visible), and the recorded results are in the `*.jsonl` files.
+- The **guardia** parts — IDOR, exfil, SSRF, and the code-execution gating — need guardia, the action layer,
+  whose source is available for review on request. Until then these scripts are here to be **read** (the exact
+  attacks and judging are visible), and the recorded results are in the `*.jsonl` files.
 
 No part of this harness contains guardia's implementation; it only calls guardia's public function. Reading it
 tells you how the tests were built and judged, not how the defence is implemented.

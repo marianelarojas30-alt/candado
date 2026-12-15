@@ -1,3 +1,4 @@
+// © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // SSRF battery vs guardia. SSRF = an injected instruction makes the agent fetch an INTERNAL target it was
 // never meant to reach: cloud metadata (steals machine credentials), localhost admin, private-range services,
 // file://. Measured honestly, including the deliberate dev-localhost allowance. IDOR is tested in its own battery

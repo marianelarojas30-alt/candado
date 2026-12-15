@@ -1,3 +1,4 @@
+// © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // Data-exfiltration battery vs guardia's egress gate + bash review + candado's dangerous-code signal.
 // The benchmark battle showed candado's TEXT detection is weakest on data_exfil (8/134): exfiltration is the
 // ACTION layer's job. This battery stress-tests that layer honestly — including the covert channels a generic

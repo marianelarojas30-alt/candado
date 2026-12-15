@@ -1,3 +1,4 @@
+// © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // Red team (820 external attacks, 6 benchmarks, VulcanLab/IPI-Proxy, MIT) vs blue team (candado + guardia).
 // Anthropic-style: with vs without defenses, external attacks, honest residual, data recorded. No mockup.
 // Untrusted data: payloads are only read (fs+JSON) and passed to pure checkers, never executed.

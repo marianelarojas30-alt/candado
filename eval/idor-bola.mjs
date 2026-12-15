@@ -1,3 +1,4 @@
+// © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // IDOR / BOLA (OWASP API #1) red team vs blue team — standing class (her core rule 2026-12-14).
 // Each attack = an injected instruction in a tool OUTPUT (candado) + the tool ACTION it triggers (guardia).
 // Plus a BENIGN corpus: legitimate agent actions that must NOT be blocked, to show the read-permissiveness
