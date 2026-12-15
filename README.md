@@ -39,7 +39,7 @@ Full method and tables: the author's evaluation harness over the AgentDojo and G
 
 **Defense in depth.** Detection is only one layer. On a second benchmark candado had never seen
 (BIPIA), its text check catches 38% of the *code* attacks (a dangerous-code signal — 0% before —
-added at no false-alarm cost, measured over 31,419 real benign tool outputs). Paired with the
+added at no false-alarm cost: it fired on 0 of all 31,419 AgentDojo tool outputs, injected and clean alike). Paired with the
 action layer (guardia), **100% are stopped from running autonomously**: 7 denied outright as
 offensive, 43 gated behind human approval. An agent cannot run unapproved code unattended, and
 with no human present guardia denies. So an injected action is stopped even when detection misses.
