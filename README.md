@@ -1,6 +1,6 @@
 # Tool Lock (candado)
 
-_© 2026 Marianela Bourgault. candado is open source (see LICENSE); the methodology, red-team batteries and the guardia action layer are proprietary — authorship and ownership retained._
+_© 2026 Marianela Bourgault. candado is source-available under the PolyForm Noncommercial License 1.0.0 (see LICENSE); commercial use requires a paid license. The methodology, red-team batteries and the guardia action layer are proprietary; authorship and ownership retained._
 
 Tool Lock approves the exact version of the tools an AI agent is allowed to use, and blocks any
 tool that changes after you approved it — showing you only what changed. It protects an agent
