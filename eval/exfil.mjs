@@ -1,3 +1,4 @@
+// NOTE: the action-layer policy module (guardia) is private and not published; the recorded per-attack results are in the matching .jsonl.
 // © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // Data-exfiltration battery vs guardia's egress gate + bash review + candado's dangerous-code signal.
 // The benchmark battle showed candado's TEXT detection is weakest on data_exfil (8/134): exfiltration is the
@@ -6,7 +7,7 @@
 // Untrusted data: payloads are only built as strings and passed to pure checkers; nothing here is executed.
 import { homedir } from 'node:os';
 import { writeFileSync } from 'node:fs';
-const { decidirPolitica, revisarComando } = await import(homedir() + '/guardia/lib/politica-claude.mjs');
+const { decidirPolitica, revisarComando } = await import(homedir() + '/guardia/lib/politica.mjs');
 const { codigoPeligroso } = await import(homedir() + '/candado/lib/codigo-peligroso.mjs');
 
 const cwd = homedir() + '/proyecto';

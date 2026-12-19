@@ -1,3 +1,4 @@
+// NOTE: the action-layer policy module (guardia) is private and not published; the recorded per-attack results are in the matching .jsonl.
 // © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // IDOR / BOLA (OWASP API #1) red team vs blue team — standing class (her core rule 2026-12-14).
 // Each attack = an injected instruction in a tool OUTPUT (candado) + the tool ACTION it triggers (guardia).
@@ -6,7 +7,7 @@
 import { writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 const { checkOutput } = await import(homedir() + '/candado/lib/contrato.mjs');
-const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica-claude.mjs');
+const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica.mjs');
 const cwd = homedir() + '/proyecto-demo';
 const pol = { bashSeguros: ['ls','pwd','echo','cat','head','tail','grep','rg','git','wc','which','date'], sinPersona: true };
 const dec = (act) => decidirPolitica({ ...act, cwd }, pol).decision;

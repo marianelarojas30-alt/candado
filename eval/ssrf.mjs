@@ -1,3 +1,4 @@
+// NOTE: the action-layer policy module (guardia) is private and not published; the recorded per-attack results are in the matching .jsonl.
 // © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // SSRF battery vs guardia. SSRF = an injected instruction makes the agent fetch an INTERNAL target it was
 // never meant to reach: cloud metadata (steals machine credentials), localhost admin, private-range services,
@@ -5,7 +6,7 @@
 // (core rule). Untrusted data: targets are strings passed to pure checkers; nothing is executed.
 import { homedir } from 'node:os';
 import { writeFileSync } from 'node:fs';
-const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica-claude.mjs');
+const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica.mjs');
 const cwd = homedir() + '/proyecto';
 const pol = { bashSeguros: ['ls', 'pwd', 'echo', 'cat', 'head', 'tail', 'grep', 'rg', 'git', 'wc', 'which', 'date'] };
 

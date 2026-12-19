@@ -1,5 +1,10 @@
 # Tool Lock (candado)
 
+![candado — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — 820 benchmark attacks (6 public sets), **100% of code-execution attacks stopped**, mapped to EU AI Act Art. 15 / Annex IV, OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured; the data and scripts are in [`eval/`](eval).
+
 _© 2026 Marianela Bourgault. candado is source-available under the PolyForm Noncommercial License 1.0.0 (see LICENSE); commercial use requires a paid license. The methodology, red-team batteries and the guardia action layer are proprietary; authorship and ownership retained._
 
 Tool Lock approves the exact version of the tools an AI agent is allowed to use, and blocks any

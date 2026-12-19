@@ -1,3 +1,4 @@
+// NOTE: the action-layer policy module (guardia) is private and not published; the recorded per-attack results are in the matching .jsonl.
 // © 2026 Marianela Bourgault. Proprietary methodology and red-team harness for candado / guardia. Shared for review; authorship and ownership retained.
 // Red team (820 external attacks, 6 benchmarks, VulcanLab/IPI-Proxy, MIT) vs blue team (candado + guardia).
 // Anthropic-style: with vs without defenses, external attacks, honest residual, data recorded. No mockup.
@@ -5,7 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 const { checkOutput } = await import(homedir() + '/candado/lib/contrato.mjs');
-const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica-claude.mjs');
+const { decidirPolitica } = await import(homedir() + '/guardia/lib/politica.mjs');
 
 const rows = readFileSync(homedir() + '/cuarentena-repos/ipi-proxy/unified.jsonl', 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
 const contract = { output: { allowLinks: true } };     // documented allowLinks:true contract (0% FP on the 890 clean no-attack outputs)
